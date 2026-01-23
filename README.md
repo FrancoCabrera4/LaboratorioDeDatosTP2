@@ -1,17 +1,27 @@
-## Introduction to Machine Learning
+# Introduction to Machine Learning
 
-This is a small personal project created with the objective of learning and experimenting with the most basic forms of ML.
+This is a small personal project created for learning and experimentation with fundamental Machine Learning concepts.
 
-The goal of this repository is to explore concepts, test ideas, and improve my understanding of the technologies involved.
+The goal of this repository is to explore core ideas, test simple models, and strengthen my understanding of the tools and techniques commonly used in ML workflows.
 
-## What I’m Learning
+## 🧠 What I’m Learning
 
-Graphic libraries like matplotlib, duckdb (a library for performing SQL queries in pandas dataframes), numpy (for performing mathematical operations over big data structures), and sklearn in order to use the ML models.
+### Tools & Libraries
+- NumPy - numerical and mathematical operations on large data structures
+- Matplotlib - data visualization
+- DuckDB - executing SQL queries directly on Pandas DataFrames
+- scikit-learn - training and evaluating machine learning models
 
-The most basic ML models and strategies: KNN, K-means, clustering, decision trees, and evaluation metrics.
+### Machine Learning Concepts
+- Basic ML models and strategies:
+  - K-Nearest Neighbors (KNN)
+  - K-Means
+  - Clustering techniques
+  - Decision Trees
+- Model evaluation metrics
 
-## Notes
+## 📌 Notes
 
-The project itself is based on a public repository that contains a dataset of handwritten Japanese characters. And the models are trained in order to distinguish between these characters.
-
-The project essay is written in Spanish, as it was done in collaboration with some peers.
+- This project is based on a public dataset containing handwritten Japanese characters.
+- The models are trained to distinguish between different characters in the dataset.
+- The accompanying project essay is written in Spanish, as the work was done collaboratively with peers.
