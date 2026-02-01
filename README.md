@@ -4,7 +4,7 @@ This is a small personal project created for learning and experimentation with f
 
 The goal of this repository is to explore core ideas, test simple models, and strengthen my understanding of the tools and techniques commonly used in ML workflows.
 
-## 🧠 What I’m Learning
+## What I’m Learning
 
 ### Tools & Libraries
 - NumPy - numerical and mathematical operations on large data structures
@@ -20,7 +20,7 @@ The goal of this repository is to explore core ideas, test simple models, and st
   - Decision Trees
 - Model evaluation metrics
 
-## 📌 Notes
+## Notes
 
 - This project is based on a public dataset containing handwritten Japanese characters.
 - The models are trained to distinguish between different characters in the dataset.
